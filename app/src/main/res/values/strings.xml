@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Siasat</string>
+    <string name="login">login</string>
+    <string name="register">register</string>
+    <string name="jadwal">jadwal</string>
+    <string name="nilai">nilai</string>
+    <string name="nim_mahasiswa">nim_mahasiswa</string>
+    <string name="mata_kuliah">mata_kuliah</string>
+    <string name="nilai_mahasiswa">nilai_mahasiswa</string>
+    <string name="input_nilai">input_nilai</string>
+    <string name="nama_mahasiswa_baru">nama_mahasiswa_baru</string>
+    <string name="nim_mahasiswa_baru">nim_mahasiswa_baru</string>
+    <string name="tambah_mahasiswa">tambah_mahasiswa</string>
+    <string name="daftar">daftar</string>
+    <string name="nim">nim</string>
+    <string name="password">password</string>
+    <string name="daftar_mahasiswa">Daftar Mahasiswa:</string>
+    <string name="daftar_mata_kuliah">Daftar Mata Kuliah:</string>
+    <string name="tambah_mata_kuliah">Tambah Mata Kuliah</string>
+    <string name="hari_dan_jam_contoh_senin_08_00_10_00">Hari dan Jam (contoh: Senin 08:00 - 10:00)</string>
+    <string name="nama_mata_kuliah">Nama Mata Kuliah</string>
+    <string name="password_mahasiswa">Password Mahasiswa</string>
+    <string name="matkul">Matkul</string>
+</resources>

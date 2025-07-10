@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "489620349374",
+    "firebase_url": "https://siasatfirebase-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "siasatfirebase",
+    "storage_bucket": "siasatfirebase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:489620349374:android:a35d2d514a060b8b6659ef",
+        "android_client_info": {
+          "package_name": "com.vincent.mini_project_siasat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFdYaxVPuJmfclTm0BUkNVxeZ40Lxzdyw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

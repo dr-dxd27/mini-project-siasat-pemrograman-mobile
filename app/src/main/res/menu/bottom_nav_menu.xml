@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:id="@+id/nav_nilai" android:title="Nilai" android:icon="@android:drawable/ic_menu_agenda" />
+    <item android:id="@+id/nav_matkul" android:title="Cari Matkul" android:icon="@android:drawable/ic_menu_search" />
+    <item android:id="@+id/nav_jadwal" android:title="Jadwal" android:icon="@android:drawable/ic_menu_my_calendar" />
+</menu>
